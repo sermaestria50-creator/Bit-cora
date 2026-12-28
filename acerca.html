@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bitácora · La agenda docente de Ser maestrIA</title>
+<meta name="description" content="Bitácora es la agenda docente de nivel medio de Ser maestrIA: cursos, asistencia, notas y temas en el celular y la compu, con los datos guardados solo en tu dispositivo.">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="recursos/paginas.css">
+</head>
+<body>
+<div class="wrap">
+<header class="top"><img src="recursos/logo.png" alt="Ser maestrIA"><div><a class="marca" href="acerca.html">Bitácora</a><span class="by">by Ser maestrIA</span></div></header>
+<h1>La agenda docente de nivel medio, en el celular y la compu</h1>
+<p class="sub">Bitácora es la versión digital del Cuaderno Docente de Ser maestrIA. Ordena tus cursos, la asistencia, las notas y los temas de cada clase, y funciona sin internet.</p>
+<p><a class="btn" href="./">Abrir Bitácora</a><a class="btn alt" href="privacidad.html">Cómo cuidamos tus datos</a></p>
+
+<h2>Qué podés hacer</h2>
+<div class="grid">
+<div class="card"><b>Tu semana de un vistazo</b>Tus clases de hoy, mañana y la semana, con el horario de cada institución y cada día.</div>
+<div class="card"><b>Asistencia en segundos</b>Presente, ausente, tarde y media asistencia; faltas justificadas que no cuentan para quedar libre.</div>
+<div class="card"><b>Notas y condiciones</b>Notas por período, promedios sin redondeos automáticos y quién está aprobado, en proceso o en riesgo.</div>
+<div class="card"><b>Temas y proyectos</b>Lo que diste en cada clase, los temas adeudados y proyectos con pasos.</div>
+<div class="card"><b>Calendario y avisos</b>Fechas de evaluaciones, entregas y reuniones, con aviso el día anterior.</div>
+<div class="card"><b>Todo imprimible</b>Listas, asistencia y notas para imprimir o descargar en PDF, Word o Excel.</div>
+</div>
+
+<h2>Tus datos son tuyos</h2>
+<ul class="resumen">
+<li>Lo que cargás en Bitácora queda guardado en tu celular o tu compu. Ser maestrIA no lo recibe ni lo ve.</li>
+<li>Si querés, conectás tu propio Google Drive para tener una copia y usar Bitácora en otro dispositivo. Se guarda en una carpeta oculta que solo usa Bitácora.</li>
+<li>No hay publicidad y no vendemos ni compartimos datos.</li>
+</ul>
+<p>Lo explicamos en detalle en la <a href="privacidad.html">Política de privacidad</a>.</p>
+
+<h2>Cómo conseguirla</h2>
+<p>Bitácora se adquiere con Ser maestrIA, por agenda anual. Al comprarla te enviamos por WhatsApp un enlace de activación a tu nombre y vinculado a tu Gmail. Lo abrís en el celular, completás tus datos y la instalás en la pantalla de inicio.</p>
+<p>Consultas: <span data-c="mail"></span> · WhatsApp <span data-c="whatsapp"></span> · Instagram <span data-c="instagram"></span></p>
+
+<footer>
+<a href="acerca.html">Acerca de Bitácora</a><a href="privacidad.html">Política de privacidad</a><a href="terminos.html">Términos de uso</a><a href="./">Abrir Bitácora</a>
+<p>Bitácora es un producto de Ser maestrIA · <span data-c="responsables"></span> · <span data-c="localidad"></span> · Contacto: <span data-c="mail"></span></p>
+</footer>
+</div>
+<script src="datos-de-contacto.js"></script>
+<script>(function(){var d=window.BITACORA_CONTACTO||{};var faltan={responsables:'nombre y apellido de las responsables',mail:'mail de contacto',whatsapp:'WhatsApp de contacto',localidad:'localidad y provincia',instagram:'Instagram'};
+document.querySelectorAll('[data-c]').forEach(function(el){var k=el.getAttribute('data-c');var v=(d[k]||'').trim();
+if(v){if(k==='mail'){el.innerHTML='<a href="mailto:'+v+'">'+v+'</a>'}else{el.textContent=v}}else{el.textContent='[completar: '+faltan[k]+']';el.className='falta'}});})();</script>
+</body>
+</html>
