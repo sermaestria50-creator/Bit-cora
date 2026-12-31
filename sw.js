@@ -1,5 +1,5 @@
 // Bitácora: guarda la app en el dispositivo para que abra sin internet.
-const V='libreta-1.0.0-75508578';
+const V='libreta-1.0.0-53910530';
 const EXT='libreta-externos';
 const CORE=['./','index.html','config.js','terminos.html','recursos/paginas.css','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png','icons/apple-touch-icon.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
